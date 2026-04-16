@@ -1,0 +1,65 @@
+<!DOCTYPE html> 
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ficha de Personagem</title>
+
+  <link rel="stylesheet" href="css/events.css">
+  <link rel="stylesheet" href="css/characterstyles.css">
+  <link rel="stylesheet" href="css/relation.css">
+  <link rel="stylesheet" href="css/timeline.css">
+</head>
+<body>
+  <main class="container">
+    <a class="back" href="index.html">← Voltar para a lista</a>
+    <section id="character-sheet" class="sheet" aria-live="polite"></section>
+    <div id="not-found" class="not-found">Personagem não encontrado.</div>
+  </main>
+
+  <template id="character-template">
+    <div class="top">
+      <div>
+        <div class="intro">
+          <h1 class="name"></h1>
+          <p class="subtitle"></p>
+        </div>
+
+        <div class="facts"></div>
+      </div>
+
+      <div class="portrait">
+        <img class="image" />
+      </div>
+    </div>
+
+    <div class="bio"></div>
+
+    <div class="extra">
+      <article class="box personalidade">
+        <h2>Personalidade</h2>
+        <p class="personalidade-text"></p>
+      </article>
+
+      <article class="box curiosidades">
+        <h2>Curiosidades</h2>
+        <ul class="curiosidades-list"></ul>
+      </article>
+
+    </div>
+
+    <div class="timeline">
+      <div class="section-title">Eventos</div>
+      <div class="timeline-list"></div>
+    </div>
+
+    <div class="relations">
+      <div class="section-title">Relações</div>
+      <div class="relations-grid"></div>
+    </div>
+  </template>
+
+  <script src="js/characters.js"></script>
+  <script src="js/characterpage.js"></script>
+</body>
+</html>
