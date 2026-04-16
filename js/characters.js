@@ -136,7 +136,7 @@ Ao final, Hae-rin identifica um possível ninho de criaturas do Caos, marcando o
     imagem: "https://i.pinimg.com/1200x/e5/70/cf/e570cfda792ee6dd0eadedfb440dc199.jpg",
     imagem_lista: "https://i.pinimg.com/1200x/9a/d1/79/9ad17939928b05a88a80c192df05ad3c.jpg",
     bio: `Eric é um semideus que cresceu sem conhecer os pais, tendo sido deixado ainda bebê em um abrigo, o único lar que já conheceu. Desde cedo, aprendeu a se virar sozinho em meio a regras rígidas e convivência difícil, desenvolvendo habilidades como enganar, se esconder e escapar de problemas com facilidade.Ágil, esperto e sempre atento, ele raramente baixa a guarda. Costuma testar as pessoas antes de confiar e prefere manter certa distância emocional, mesmo sendo naturalmente carismático. Apesar disso, sabe se adaptar a qualquer ambiente e sempre encontra uma saída, às vezes antes mesmo do problema acontecer. O parkour é parte essencial da sua vida. Eric se move por Nova York com liberdade, usando telhados, becos e escadas como se fossem caminhos naturais. Rápido e leve, é difícil de acompanhar. Por trás do jeito descontraído, existe alguém estratégico e observador, algo que só quem realmente presta atenção consegue perceber.`,
-    personalidade: "Astudo, independente e pouco acessível emocionalmente.",
+    personalidade: "Astuto, independente e pouco acessível emocionalmente.",
     curiosidades: [
       "Odeia que toquem em suas coisas sem permissão",
       "É claustrofóbico",
